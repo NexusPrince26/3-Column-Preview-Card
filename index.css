@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Young+Serif&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 95%);
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    width: 750px;
+}
+h1{
+    color: hsl(0, 0%, 95%);
+    font-family: "Big Shoulders", sans-serif;
+}
+p{
+    color: hsla(0, 0%, 100%, 0.75);
+    font-family: "Lexend Deca", sans-serif;
+    font-size: small;
+    line-height: 20px;
+}
+.sedans{
+    background-color: hsl(31, 77%, 52%);
+    height: 400px;
+    width: 250px;
+    padding: 40px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.sedans img, h1{
+    padding-bottom: 30px;
+}
+.sedans p{
+    padding-bottom: 85px;
+}
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+    height: 400px;
+    width: 250px;
+    padding: 40px;
+}
+.suvs img, h1{
+    padding-bottom: 30px;
+}
+.suvs p{
+    padding-bottom: 70px;
+}
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+    height: 400px;
+    width: 250px;
+    padding: 30px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.luxury img, h1{
+    padding-bottom: 30px;
+}
+.luxury p{
+    padding-bottom: 70px;
+}
+.sedans button{
+    display: block;
+    margin: 0 auto;
+    border-radius: 50px;
+    border: none;
+    height: 30px;
+    width: 100px;
+    color: hsl(31, 77%, 52%);
+    background-color: hsl(0, 0%, 95%);;
+}
+.suvs button{
+    display: block;
+    margin: 0 auto;
+    border-radius: 50px;
+    border: none;
+    height: 30px;
+    width: 100px;
+    color: hsl(184, 100%, 22%);
+    background-color: hsl(0, 0%, 95%);
+}
+.luxury button{
+    display: block;
+    margin: 0 auto;
+    border-radius: 50px;
+    border: none;
+    height: 30px;
+    width: 100px;
+    color: hsl(179, 100%, 13%);
+    background-color: hsl(0, 0%, 95%);
+}
+.sedans button:hover{
+    background-color: hsl(31, 77%, 52%);
+    color: hsl(0, 0%, 95%);
+    cursor: pointer;
+    border: 2px solid hsl(0, 0%, 95%);
+}
+.suvs button:hover{
+    background-color: hsl(184, 100%, 22%);
+    color: hsl(0, 0%, 95%);
+    cursor: pointer;
+    border: 2px solid hsl(0, 0%, 95%);
+}
+.luxury button:hover{
+    background-color: hsl(179, 100%, 13%);
+    color: hsl(0, 0%, 95%);
+    cursor: pointer;
+    border: 2px solid hsl(0, 0%, 95%);
+}
+.attribution { 
+    font-size: 0.6875rem; text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
